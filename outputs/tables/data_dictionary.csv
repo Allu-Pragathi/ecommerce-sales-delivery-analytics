@@ -1,0 +1,8 @@
+metric,definition
+merchandise_sales_brl,Sum of item price for delivered orders; freight excluded.
+average_order_value_brl,Delivered merchandise sales divided by distinct delivered orders.
+cancellation_rate_pct,Canceled orders divided by all source orders.
+late_delivery_rate_pct,Delivered orders later than estimated date divided by orders with actual and estimated delivery dates.
+average_delivery_days,Average calendar days from purchase to delivery for delivered orders.
+average_review_score,Average valid review score from one to five.
+repeat_customer_rate_pct,Unique customers with at least two delivered orders divided by unique customers with one or more delivered order.

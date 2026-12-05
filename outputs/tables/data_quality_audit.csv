@@ -1,0 +1,10 @@
+source_table,raw_rows,clean_rows,duplicate_rows_removed,invalid_or_orphan_rows_removed
+orders,99441,99441,0,0
+items,112650,112650,0,0
+customers,99441,99441,0,0
+products,32951,32951,0,0
+payments,103886,103886,0,0
+sellers,3095,3095,0,0
+translation,71,71,0,0
+reviews,99224,98410,814,0
+geolocation,1000163,19015,0,0

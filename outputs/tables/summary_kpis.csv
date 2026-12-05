@@ -1,0 +1,15 @@
+metric,value
+merchandise_sales_brl,13221498.11
+delivered_orders,96478.0
+average_order_value_brl,137.0415857501192
+all_orders,99441.0
+cancelled_orders,625.0
+cancellation_rate_pct,0.6285133898492573
+measured_deliveries,96470.0
+late_delivery_rate_pct,8.11
+average_delivery_days,12.6
+average_review_score,4.09
+scored_reviews,98410.0
+repeat_customer_rate_pct,3.0
+purchasing_customers,93358.0
+repeat_customers,2801.0

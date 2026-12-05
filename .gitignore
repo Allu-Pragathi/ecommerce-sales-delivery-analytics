@@ -1,0 +1,6 @@
+# The source CSVs and cleaned Olist tables are part of the portfolio.
+data/olist_analytics.db
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/

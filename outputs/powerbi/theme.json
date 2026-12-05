@@ -1,0 +1,14 @@
+{
+  "name": "Olist Portfolio",
+  "dataColors": [
+    "#17324D",
+    "#14998A",
+    "#E7A23B",
+    "#D9675B",
+    "#2F6B8A",
+    "#8C78B8"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#22313F",
+  "tableAccent": "#14998A"
+}
